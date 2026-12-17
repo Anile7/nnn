@@ -31,7 +31,11 @@ namespace _32_1_Ibragimova_project1.NeuroNet
 
         public void ForwardPass(double[] netInput)
         {
-            hidden_layer1.Data=netInput;
+            double[] centered = new double[netInput.Length];
+            for (int i = 0; i < netInput.Length; i++)
+                centered[i] = netInput[i] - 0.5;
+
+            hidden_layer1.Data=centered;
             hidden_layer1.Recognize(null,hidden_layer2);
             hidden_layer2.Recognize(null,output_layer);
 

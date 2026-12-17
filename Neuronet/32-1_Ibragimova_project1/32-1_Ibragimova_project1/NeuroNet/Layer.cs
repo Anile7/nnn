@@ -18,7 +18,7 @@ namespace _32_1_Ibragimova_project1.NeuroNet
         protected int numofneurons;           // Число нейронов текущего слоя
         protected int numofprevneurons;       // Число нейронов предыдущего слоя
         protected const double learningrate = 0.075; // Скорость обучения
-        protected const double momentum = 0.450;      // Момент обучения
+        protected const double momentum = 0.46;      // Момент обучения
         protected double[,] lastdeltaweights;       // Веса предыдущей итерации
         protected Neuron[] neurons;                 // Массив нейронов
 
@@ -82,7 +82,7 @@ namespace _32_1_Ibragimova_project1.NeuroNet
         // Метод работы с массивом синаптических весов слоя
         public double[,] WeightInitialize(MemoryMode mm, string path)
         {
-            char[] delim = new char[] { ';', ' ', '_' }; // Разделители слов - пробел, запятая, точка с запятой
+            char[] delim = new char[] { ';', ' ' }; // Разделители слов - пробел, точка с запятой
             string tmpStr;                               // Временная строка для чтения
             string[] tmpStrWeights;                      // Временный массив строк
             double[,] weights = new double[numofneurons, numofprevneurons + 1]; // Массив синаптических весов
