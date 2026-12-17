@@ -43,7 +43,7 @@ namespace _32_1_Ibragimova_project1.NeuroNet
         {
             input_layer = new InputLayer(NetworkMode.Train);
 
-            int epoches = 10;
+            int epoches = 7;
             double tmpSumError;
             double[] errors;
             double[] tmp_gsums1;
@@ -102,7 +102,7 @@ namespace _32_1_Ibragimova_project1.NeuroNet
         {
             input_layer = new InputLayer(NetworkMode.Test);
 
-            int epoches = 2;
+            int epoches = 4;
             double tmpSumError;
             double[] errors;
 
